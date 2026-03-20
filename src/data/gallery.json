@@ -1,0 +1,134 @@
+[
+  {
+    "id": "sunset-lake",
+    "title": "Sunset Over Lake",
+    "description": "A warm oil painting capturing golden hour reflections.",
+    "src": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1600&q=80",
+    "lowRes": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=45",
+    "placeholder": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=200&q=10",
+    "alt": "Sunset reflected in lake with mountains in the background",
+    "photographer": "Photo by Omid Armin on Unsplash",
+    "tags": ["landscape", "sunset", "oil"]
+  },
+  {
+    "id": "abstract-geometry",
+    "title": "Abstract Geometry",
+    "description": "A modern composition with bold color and shape.",
+    "src": "https://images.unsplash.com/photo-1529921879218-80b0f5fc0546?auto=format&fit=crop&w=1600&q=80",
+    "lowRes": "https://images.unsplash.com/photo-1529921879218-80b0f5fc0546?auto=format&fit=crop&w=800&q=45",
+    "placeholder": "https://images.unsplash.com/photo-1529921879218-80b0f5fc0546?auto=format&fit=crop&w=200&q=10",
+    "alt": "Colorful abstract geometric shapes",
+    "photographer": "Photo by Dmytro Sukhovey on Unsplash",
+    "tags": ["abstract", "color", "geometry"]
+  },
+  {
+    "id": "quiet-forest",
+    "title": "Quiet Forest",
+    "description": "A moody watercolor scene with mist and pines.",
+    "src": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1600&q=80",
+    "lowRes": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=45",
+    "placeholder": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=200&q=10",
+    "alt": "Foggy forest with sunlight filtering through the trees",
+    "photographer": "Photo by Jamie Street on Unsplash",
+    "tags": ["nature", "mood", "watercolor"]
+  },
+  {
+    "id": "studio-still-life",
+    "title": "Studio Still Life",
+    "description": "A cinematic set up with soft light and rich shadows.",
+    "src": "https://images.unsplash.com/photo-1537688500235-5d9c48164c71?auto=format&fit=crop&w=1600&q=80",
+    "lowRes": "https://images.unsplash.com/photo-1537688500235-5d9c48164c71?auto=format&fit=crop&w=800&q=45",
+    "placeholder": "https://images.unsplash.com/photo-1537688500235-5d9c48164c71?auto=format&fit=crop&w=200&q=10",
+    "alt": "Still life composition in a studio setting",
+    "photographer": "Photo by Vladimir Fedotov on Unsplash",
+    "tags": ["studio", "still life", "cinematic"]
+  },
+  {
+    "id": "color-story",
+    "title": "Color Story",
+    "description": "A vivid palette that emphasizes texture and contrast.",
+    "src": "https://images.unsplash.com/photo-1520975913052-92a88872b7c9?auto=format&fit=crop&w=1600&q=80",
+    "lowRes": "https://images.unsplash.com/photo-1520975913052-92a88872b7c9?auto=format&fit=crop&w=800&q=45",
+    "placeholder": "https://images.unsplash.com/photo-1520975913052-92a88872b7c9?auto=format&fit=crop&w=200&q=10",
+    "alt": "Bold color swatches and texture close-up",
+    "photographer": "Photo by Stefan Cosma on Unsplash",
+    "tags": ["color", "texture", "abstract"]
+  },
+  {
+    "id": "line-work",
+    "title": "Minimalist Line Work",
+    "description": "A simple composition in black and white lines.",
+    "src": "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=1600&q=80",
+    "lowRes": "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=800&q=45",
+    "placeholder": "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=200&q=10",
+    "alt": "Monochrome abstract line drawing",
+    "photographer": "Photo by Nick Fewings on Unsplash",
+    "tags": ["monochrome", "line", "minimal"]
+  },
+  {
+    "id": "cityscape-night",
+    "title": "Cityscape at Night",
+    "description": "A high-contrast urban skyline with dynamic lighting.",
+    "src": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1600&q=80&sat=-40",
+    "lowRes": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=45&sat=-40",
+    "placeholder": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=200&q=10&sat=-40",
+    "alt": "Night city skyline",
+    "photographer": "Photo by Omid Armin on Unsplash",
+    "tags": ["city", "night", "contrast"]
+  },
+  {
+    "id": "textured-paint",
+    "title": "Textured Abstract",
+    "description": "Layers of paint create depth and motion.",
+    "src": "https://images.unsplash.com/photo-1518991791755-cf840f5f8022?auto=format&fit=crop&w=1600&q=80",
+    "lowRes": "https://images.unsplash.com/photo-1518991791755-cf840f5f8022?auto=format&fit=crop&w=800&q=45",
+    "placeholder": "https://images.unsplash.com/photo-1518991791755-cf840f5f8022?auto=format&fit=crop&w=200&q=10",
+    "alt": "Close-up of textured paint",
+    "photographer": "Photo by ROCKETSS on Unsplash",
+    "tags": ["texture", "abstract", "color"]
+  },
+  {
+    "id": "architectural-angles",
+    "title": "Architectural Angles",
+    "description": "Clean lines and strong geometry in modern design.",
+    "src": "https://images.unsplash.com/photo-1512719994958-a010e2ccdfb4?auto=format&fit=crop&w=1600&q=80",
+    "lowRes": "https://images.unsplash.com/photo-1512719994958-a010e2ccdfb4?auto=format&fit=crop&w=800&q=45",
+    "placeholder": "https://images.unsplash.com/photo-1512719994958-a010e2ccdfb4?auto=format&fit=crop&w=200&q=10",
+    "alt": "Modern architecture with sharp lines",
+    "photographer": "Photo by Lorenzo Herrera on Unsplash",
+    "tags": ["architecture", "geometry", "minimal"]
+  },
+  {
+    "id": "soft-portrait",
+    "title": "Soft Portrait",
+    "description": "Portrait lighting that feels cinematic and warm.",
+    "src": "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=1600&q=80",
+    "lowRes": "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=45",
+    "placeholder": "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=200&q=10",
+    "alt": "Portrait with soft lighting",
+    "photographer": "Photo by Brooke Cagle on Unsplash",
+    "tags": ["portrait", "cinematic", "warm"]
+  },
+  {
+    "id": "botanical-study",
+    "title": "Botanical Study",
+    "description": "Delicate plant forms captured in quiet detail.",
+    "src": "https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1600&q=80",
+    "lowRes": "https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=800&q=45",
+    "placeholder": "https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=200&q=10",
+    "alt": "Detailed botanical leaves",
+    "photographer": "Photo by Annie Spratt on Unsplash",
+    "tags": ["botanical", "nature", "detail"]
+  },
+  {
+    "id": "monochrome-contrast",
+    "title": "Monochrome Contrast",
+    "description": "Strong black and white shapes that pull the eye.",
+    "src": "https://images.unsplash.com/photo-1493752604693-9049ccdff1d2?auto=format&fit=crop&w=1600&q=80",
+    "lowRes": "https://images.unsplash.com/photo-1493752604693-9049ccdff1d2?auto=format&fit=crop&w=800&q=45",
+    "placeholder": "https://images.unsplash.com/photo-1493752604693-9049ccdff1d2?auto=format&fit=crop&w=200&q=10",
+    "alt": "High contrast black and white abstract",
+    "photographer": "Photo by Jonas Leupe on Unsplash",
+    "tags": ["monochrome", "contrast", "graphic"]
+  }
+]
